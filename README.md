@@ -4,7 +4,7 @@ A parameterizable SPI master controller implemented in Verilog. The design suppo
 
 ## Architecture
 
-![SPI master controller architecture](Block diagram/spi_architecture.png)
+![SPI master controller architecture](block_diagram/spi_architecture.png)
 
 The diagram summarizes the controller, configuration inputs, transmit/receive buffers, clock timing, and external SPI signals. It is a conceptual view of the submitted RTL.
 
