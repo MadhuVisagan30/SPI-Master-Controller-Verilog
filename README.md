@@ -37,11 +37,7 @@ The submitted timing report contains negative setup slack and minimum-pulse-widt
 
 - `code/t2a_spi.v` — RTL implementation
 - `Testbench/tb.v` — simulation testbench
-- `output_files/` — selected Quartus reports
 - `t2a_spi.qpf`, `t2a_spi.qsf` — Quartus project files
 
-## Running
-
-Open `t2a_spi.qpf` in Quartus Prime to inspect the FPGA project. Run the testbench using ModelSim/Questa with `code/t2a_spi.v` and `Testbench/tb.v` added to the simulation.
 
 > No physical FPGA-board testing is claimed for this project.
