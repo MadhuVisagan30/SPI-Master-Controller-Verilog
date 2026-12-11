@@ -37,7 +37,6 @@ The submitted timing report contains negative setup slack and minimum-pulse-widt
 
 - `code/t2a_spi.v` — RTL implementation
 - `Testbench/tb.v` — simulation testbench
-- `Verification/msim_transcript` — submitted ModelSim transcript
 - `output_files/` — selected Quartus reports
 - `t2a_spi.qpf`, `t2a_spi.qsf` — Quartus project files
 
