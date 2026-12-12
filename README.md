@@ -20,6 +20,31 @@ The diagram summarizes the controller, configuration inputs, transmit/receive bu
 
 ## Verification
 
+## Simulation
+
+### SPI Mode 0 — ModelSim RTL Simulation
+
+The following waveform demonstrates an 8-bit SPI
+communication transaction.
+
+![SPI Mode 0 Waveform](Waveforms/waveform.png)
+
+**Configuration**
+- CPOL = 0
+- CPHA = 0
+- Word length = 8 bits
+- Bit order = MSB first
+- System clock = 50 MHz
+- SPI clock = 1 MHz
+
+**Observed results**
+- Eight SCLK pulses generated.
+- Active-low chip select operation.
+- Serial data transmission and reception.
+- Received data matched expected data.
+- Error count = 0.
+
+
 The submitted ModelSim testbench exercises six transmit/receive patterns and reports `No errors encountered, congratulations!`.
 
 **Verification scope:** The submitted testbench checks Mode 0 (`CPOL=0`, `CPHA=0`), MSB-first, 8-bit transfers. Other parameter settings are present in the RTL but are not independently verified by this testbench.
